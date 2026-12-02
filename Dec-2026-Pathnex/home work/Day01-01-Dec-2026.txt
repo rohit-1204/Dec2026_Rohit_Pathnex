@@ -1,0 +1,50 @@
+=============================================================================================
+IP Address: Unique address used to identify a device on a network.
+
+====================================================================
+1. IP Versions
+- IPv4: 32 bits
+- IPv6: 128 bits
+====================================================================
+
+2. IP Classes
+Class	Range	Default Subnet Mask
+A	1 - 126	255.0.0.0
+B	128 - 191	255.255.0.0
+C	192 - 223	255.255.255.0
+D	224 - 239	Multicast
+E	240 - 255	Experimental
+====================================================================
+
+3. Private IP Ranges
+- Class A: 10.0.0.0  -  10.255.255.255
+- Class B: 172.16.0.0  -  172.31.255.255
+- Class C: 192.168.0.0  -  192.168.255.255
+====================================================================
+
+
+4. Important Concepts
+- Public IP: Internet communication.
+- Private IP: Internal network communication.
+- Static IP: Fixed IP.
+- Dynamic IP: Automatically assigned IP.
+- DNS: Domain name to IP.
+- DHCP: Automatically assigns IP.
+- Gateway: Connects different networks.
+- Subnet Mask: Separates network and host portions.
+
+====================================================================
+
+
+5. CIDR Range
+CIDR	Total IPs
+/24	=>   256
+/25	=>   128
+/26	=>   64
+/27	=>   32
+/28	=>   16
+/29	=>   8
+/30	=>   4
+/32	=>   1
+====================================================================
+Remember: IPv4 = 32 bits, 4 octets, each octet = 0 - 255.
