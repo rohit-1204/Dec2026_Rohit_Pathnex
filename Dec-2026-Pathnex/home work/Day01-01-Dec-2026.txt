@@ -8,12 +8,12 @@ IP Address: Unique address used to identify a device on a network.
 ====================================================================
 
 2. IP Classes
-Class	Range	Default Subnet Mask
-A	1 - 126	255.0.0.0
-B	128 - 191	255.255.0.0
-C	192 - 223	255.255.255.0
-D	224 - 239	Multicast
-E	240 - 255	Experimental
+Class	Range	    Default Subnet Mask
+A	    1 - 126	     255.0.0.0
+B	    128 - 191	255.255.0.0
+C	    192 - 223	255.255.255.0
+D	    224 - 239	Multicast
+E	    240 - 255	Experimental
 ====================================================================
 
 3. Private IP Ranges
@@ -23,7 +23,7 @@ E	240 - 255	Experimental
 ====================================================================
 
 
-4. Important Concepts
+4. Important Concepts  
 - Public IP: Internet communication.
 - Private IP: Internal network communication.
 - Static IP: Fixed IP.
