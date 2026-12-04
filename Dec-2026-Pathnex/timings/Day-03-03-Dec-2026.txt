@@ -1,0 +1,13 @@
+What I did today
+an hour - Revised Linux commands read the details with options and parameters
+Commands like 
+    ls
+    cd 
+    pwd
+    find 
+    chmod 
+    id 
+    
+1:30 mins linux cmomand  practice on EC2
+
+30 Min  English speaking with a friend on phone call
